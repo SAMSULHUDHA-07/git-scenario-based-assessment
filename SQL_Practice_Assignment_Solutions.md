@@ -1,6 +1,6 @@
 # SQL Practice Assignment — Solutions
 
-**SQL Dialect:** MySQL 8.0+  
+**SQL Dialect:** MySQL 8.0+    
 **Total Questions:** 45
 
 > Assume tables already exist with the given sample data whenever a question states so. All queries follow MySQL 8.0+ syntax.
